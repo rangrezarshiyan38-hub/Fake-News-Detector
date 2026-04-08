@@ -126,4 +126,4 @@ gunicorn
 pandas
 scikit-learn
 numpy
-flask_sqlalchemy
+flask-sqlalchemy
